@@ -284,3 +284,37 @@ img { max-width: 100%; }
 .way-step:nth-child(5) .way-num { background: #BAE620; color: #1B2452; }
 .way-txt { margin: 0; padding-top: 3px; color: #14203F; font-size: 15px; font-weight: 600; line-height: 1.95; }
 @media (min-width: 760px) { .way-panel { padding: 22px; } .way-txt { font-size: 15.5px; } }
+
+
+/* ---------- آراء العملاء: her real reviews in the REVIEW card language ---------- */
+.more-wrap { margin: 18px 0 0; }
+.rv-list { display: grid; gap: 30px; margin-top: 24px; }
+.rv-card { position: relative; padding: 0; background: #fff; }
+.rv-head { position: relative; z-index: 3; display: flex; align-items: flex-end; justify-content: space-between; gap: 14px; padding: 0 14px 0 18px; }
+.rv-sig { display: block; width: 108px; height: auto; margin-bottom: 16px; }
+.rv-chip {
+    display: inline-block; margin-bottom: -12px; position: relative; z-index: 2;
+    padding: 7px 20px; border-radius: 999px; background: #BAE620; color: #1B2452;
+    font-family: 'Poppins', 'Noto Kufi Arabic', sans-serif; font-size: 11px; font-weight: 800;
+    letter-spacing: 2.6px; box-shadow: 0 0 0 4px #fff;
+}
+.rv-frame {
+    position: relative; z-index: 1; padding: 9px; border: 5px solid #1B2452; border-radius: 28px;
+    background: #fff; box-shadow: 7px 7px 0 #BAE620;
+}
+.rv-frame::after {
+    content: ''; position: absolute; inset: -11px; border: 1.5px solid #d7dcea;
+    border-radius: 34px; pointer-events: none;
+}
+.rv-frame img { display: block; width: 100%; height: auto; border-radius: 17px; background: #fff; }
+.rv-mark {
+    display: block; margin-top: 14px; padding-inline-end: 6px; text-align: left;
+    color: #c2c8d8; font-family: 'Poppins', sans-serif; font-size: 9px;
+    font-weight: 600; letter-spacing: 1.7px;
+}
+@media (min-width: 760px) {
+    .rv-list { gap: 40px; }
+    .rv-card { max-width: 720px; margin: 0 auto; }
+    .rv-sig { width: 124px; }
+    .rv-chip { font-size: 12px; padding: 8px 24px; letter-spacing: 3px; }
+}

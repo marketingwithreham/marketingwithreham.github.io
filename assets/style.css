@@ -86,9 +86,10 @@ img { max-width: 100%; }
 .list li { position: relative; margin: 8px 0; padding-inline-start: 22px; font-size: 14.5px; line-height: 1.95; }
 .list li::before { content: '◆'; position: absolute; inset-inline-start: 0; top: 0.7em; color: #0B47B0; font-size: 9px; }
 .result { margin: 26px 0 0; padding: 14px 18px; border-radius: 12px; background: #BAE620; color: #1B2452; font-family: 'Poppins', 'Noto Kufi Arabic', sans-serif; font-size: 14px; font-weight: 800; text-align: left; }
-.next { display: block; margin-top: 22px; padding: 16px 18px; border: 2px solid #1B2452; border-radius: 18px 6px; color: #1B2452; text-decoration: none; box-shadow: 5px 5px 0 #4FE8DC; }
-.next span { display: block; margin-bottom: 4px; color: #0B47B0; font-size: 12px; font-weight: 600; }
-.next b { display: block; font-family: 'Poppins', 'Noto Kufi Arabic', sans-serif; font-size: 15px; font-weight: 800; text-align: right; }
+.next { display: flex; align-items: center; gap: 12px; margin-top: 22px; padding: 14px 16px; border: 2px solid #1B2452; border-radius: 18px 6px; color: #1B2452; text-decoration: none; box-shadow: 5px 5px 0 #4FE8DC; }
+.next .num { flex: none; padding: 5px 11px; border-radius: 8px; font-size: 13px; }
+.next b { font-family: 'Poppins', 'Noto Kufi Arabic', sans-serif; font-size: 15px; font-weight: 800; text-align: right; }
+.next .next-arrow { flex: none; color: #0B47B0; font-size: 17px; font-weight: 800; line-height: 1; }
 
 .signature { display: block; width: 130px; height: auto; margin-top: 18px; }
 .foot { margin-top: 38px; padding-top: 22px; border-top: 1px solid #e9e6e3; text-align: center; }

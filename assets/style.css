@@ -198,3 +198,47 @@ img { max-width: 100%; }
 @media (min-width: 760px) { .doors { grid-template-columns: 1fr 1fr; align-items: start; } }
 
 @media (max-width: 600px) { .site-nav { position: static; } }
+
+
+/* ---------- about page (her full About Me) ---------- */
+.ab-hero { margin-top: 20px; background: #1B2452; color: #fff; border-radius: 26px; padding: 24px; display: grid; gap: 20px; }
+.ab-eyebrow { display: inline-block; padding: 5px 13px; border-radius: 999px; background: #BAE620; color: #1B2452; font-family: 'Poppins', 'Noto Kufi Arabic', sans-serif; font-size: 11.5px; font-weight: 800; letter-spacing: 0.2px; }
+.ab-quote { margin: 16px 0 14px; color: #fff; font-family: 'Poppins', 'Noto Kufi Arabic', sans-serif; font-size: clamp(21px, 4.8vw, 34px); font-weight: 800; line-height: 1.28; text-align: left; direction: ltr; }
+.ab-hero .p { color: #E7EAF6; font-size: 15px; line-height: 2.05; }
+.ab-hero .ab-lead { color: #fff; font-weight: 600; font-size: 15.5px; }
+.ab-photo { position: relative; align-self: end; }
+.ab-photo img { display: block; width: 100%; border-radius: 18px; background: #fff; }
+.ab-photo span { position: absolute; bottom: 6%; inset-inline-end: 0; background: #1B2452; color: #fff; border: 2px solid #BAE620; border-radius: 40px; padding: 6px 14px; font-size: 12px; font-weight: 600; box-shadow: 4px 4px 0 #BAE620; }
+.ab-sec { margin-top: 34px; }
+.ab-h { display: flex; align-items: center; gap: 10px; margin: 0 0 14px; color: #1B2452; font-family: 'Poppins', 'Noto Kufi Arabic', sans-serif; font-size: clamp(18px, 4vw, 25px); font-weight: 800; line-height: 1.45; text-align: right; }
+.ab-h::before { content: '\25C6'; color: #BAE620; font-size: 0.6em; line-height: 1; }
+.ab-h-light { color: #fff; }
+.ab-h-light::before { color: #4FE8DC; }
+.ab-why { padding-inline-start: 16px; border-inline-start: 4px solid #0B47B0; }
+.ab-cards { display: grid; gap: 12px; }
+.ab-card { position: relative; padding: 16px 16px 14px; border: 1.5px solid #d9e0f2; border-radius: 18px 5px; background: #fff; }
+.ab-card .p { margin: 0; font-size: 14.5px; }
+.ab-num { display: inline-grid; place-items: center; width: 30px; height: 30px; margin-bottom: 8px; border-radius: 9px; background: #BAE620; color: #1B2452; font-family: 'Poppins', sans-serif; font-size: 11.5px; font-weight: 800; }
+.ab-label { margin: 18px 0 10px; color: #0B47B0; font-size: 15px; font-weight: 700; }
+.ab-strong { font-weight: 600; color: #1B2452; }
+.ab-panel { padding: 24px 20px; border-radius: 24px; }
+.ab-panel-blue { background: #0B47B0; color: #fff; }
+.ab-panel-mint { background: #E9FBF9; border: 1.5px solid #4FE8DC; }
+.ab-light { color: #E7EAF6; }
+.ab-svcs { display: grid; gap: 12px; margin-top: 16px; }
+.ab-svc { padding: 16px; border-radius: 16px 5px; background: rgba(255, 255, 255, 0.08); border: 1.5px solid rgba(79, 232, 220, 0.5); }
+.ab-svc-head { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+.ab-svc-num { flex: none; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 9px; background: #BAE620; color: #1B2452; font-family: 'Poppins', sans-serif; font-size: 11.5px; font-weight: 800; }
+.ab-svc-h { margin: 0; color: #fff; font-family: 'Poppins', sans-serif; font-size: 15px; font-weight: 800; text-align: right; }
+.ab-svc .p { margin: 0; font-size: 14px; }
+.ab-flow { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 16px 0 14px; padding: 0; list-style: none; }
+.ab-flow li { position: relative; padding: 12px; padding-inline-start: 44px; background: #F4F7FF; border: 1.5px solid #d9e0f2; border-radius: 14px 4px; color: #1B2452; font-size: 13.5px; font-weight: 600; line-height: 1.85; }
+.ab-flow li span { position: absolute; inset-inline-start: 10px; top: 12px; display: grid; place-items: center; width: 26px; height: 26px; border-radius: 8px; background: #0B47B0; color: #fff; font-family: 'Poppins', sans-serif; font-size: 10.5px; font-weight: 800; }
+.ab-flow li:nth-child(3n+2) span { background: #BAE620; color: #1B2452; }
+.ab-vision { padding: 26px 22px; border-radius: 24px; background: #1B2452; color: #fff; }
+.ab-vision-lead { margin: 0 0 14px; color: #BAE620; font-size: clamp(17px, 4vw, 22px); font-weight: 800; line-height: 1.7; }
+.ab-close { padding: 26px 22px; border-radius: 24px; background: #BAE620; color: #1B2452; text-align: center; }
+.ab-close-ar { margin: 0 0 14px; font-size: 15.5px; font-weight: 700; line-height: 2.05; }
+.ab-close-en { margin: 0; color: #1B2452; font-family: 'Poppins', sans-serif; font-size: 15px; font-weight: 800; line-height: 1.5; text-align: left; }
+@media (min-width: 720px) { .ab-cards { grid-template-columns: 1fr 1fr; } .ab-svcs { grid-template-columns: 1fr 1fr; } .ab-flow { grid-template-columns: 1fr 1fr 1fr; } }
+@media (min-width: 760px) { .ab-hero { grid-template-columns: 1.1fr 0.9fr; align-items: center; padding: 34px; gap: 30px; } }

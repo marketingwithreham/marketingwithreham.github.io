@@ -268,6 +268,7 @@ img { max-width: 100%; }
 .jr-divide { position: relative; z-index: 1; margin: 2px 0 16px; margin-inline-start: 47px; padding: 13px 14px; border-radius: 14px 4px; background: #F7FCE9; border: 1.5px dashed #BAE620; }
 .jr-divide b { display: block; margin-bottom: 6px; color: #1B2452; font-family: 'Poppins', 'Noto Kufi Arabic', sans-serif; font-size: 12px; font-weight: 800; }
 .jr-divide span { display: block; color: #14203F; font-size: 13.5px; font-weight: 500; line-height: 1.95; }
+.jr-range { color: #97a0b8; font-family: 'Poppins', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: .4px; }
 @media (min-width: 720px) { .jr-name { font-size: 15.5px; } .jr-divide span { font-size: 14px; } }
 
 

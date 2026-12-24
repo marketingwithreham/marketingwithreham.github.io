@@ -307,6 +307,16 @@ img { max-width: 100%; }
     border-radius: 34px; pointer-events: none;
 }
 .rv-frame img { display: block; width: 100%; height: auto; border-radius: 17px; background: #fff; }
+.rv-card--label .rv-head { gap: 8px; }
+.rv-client { display: flex; flex-direction: column; align-items: center; gap: 1px; margin-bottom: 5px; text-align: center; }
+.rv-client-en {
+    font-family: 'Poppins', sans-serif; font-size: 8.5px; font-weight: 600; letter-spacing: .3px;
+    color: #1B2452; white-space: nowrap; line-height: 1.15;
+}
+.rv-client-ar {
+    font-family: 'Noto Kufi Arabic', sans-serif; font-size: 10.5px; font-weight: 700;
+    color: #1B2452; line-height: 1.35;
+}
 .rv-mark {
     display: block; margin-top: 14px; padding-inline-end: 6px; text-align: left;
     color: #c2c8d8; font-family: 'Poppins', sans-serif; font-size: 9px;
@@ -317,4 +327,6 @@ img { max-width: 100%; }
     .rv-card { max-width: 720px; margin: 0 auto; }
     .rv-sig { width: 124px; }
     .rv-chip { font-size: 12px; padding: 8px 24px; letter-spacing: 3px; }
+    .rv-client-en { font-size: 9.5px; }
+    .rv-client-ar { font-size: 12px; }
 }

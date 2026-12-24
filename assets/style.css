@@ -242,3 +242,26 @@ img { max-width: 100%; }
 .ab-close-en { margin: 0; color: #1B2452; font-family: 'Poppins', sans-serif; font-size: 15px; font-weight: 800; line-height: 1.5; text-align: left; }
 @media (min-width: 720px) { .ab-cards { grid-template-columns: 1fr 1fr; } .ab-svcs { grid-template-columns: 1fr 1fr; } .ab-flow { grid-template-columns: 1fr 1fr 1fr; } }
 @media (min-width: 760px) { .ab-hero { grid-template-columns: 1.1fr 0.9fr; align-items: center; padding: 34px; gap: 30px; } }
+
+
+/* ---------- client journey (طريقة العمل) ---------- */
+.jr { margin: 26px 0 6px; max-width: 680px; }
+.jr-head { display: flex; align-items: center; gap: 10px; margin-bottom: 16px; }
+.jr-title { margin: 0; color: #1B2452; font-size: clamp(17px, 4vw, 21px); font-weight: 800; line-height: 1.5; }
+.jr-title::before { content: '\25C6'; margin-inline-end: 8px; color: #BAE620; font-size: 0.6em; vertical-align: middle; }
+.jr-chip { display: inline-block; padding: 3px 11px; border-radius: 999px; background: #1B2452; color: #BAE620; font-family: 'Poppins', sans-serif; font-size: 11px; font-weight: 800; }
+.jr-track { position: relative; margin: 0; padding: 0; list-style: none; }
+.jr-track::before { content: ''; position: absolute; inset-inline-start: 16px; top: 10px; bottom: 34px; width: 3px; border-radius: 3px; background: linear-gradient(to bottom, #1B2452 0%, #0B47B0 46%, #4FE8DC 72%, #BAE620 100%); }
+.jr-track::after { content: ''; position: absolute; inset-inline-start: 11px; bottom: 12px; width: 14px; height: 14px; transform: rotate(45deg); border-radius: 4px; background: #BAE620; }
+.jr-phase { position: relative; z-index: 1; margin: 16px 0 10px; padding: 7px 14px; background: #fff; color: #0B47B0; font-family: 'Poppins', 'Noto Kufi Arabic', sans-serif; font-size: 11.5px; font-weight: 800; line-height: 1.6; letter-spacing: 0.1px; }
+.jr-phase:first-child { margin-top: 0; }
+.jr-stage { position: relative; display: flex; align-items: flex-start; gap: 12px; padding: 0 0 14px; }
+.jr-dot { position: relative; z-index: 1; flex: none; display: grid; place-items: center; width: 35px; height: 35px; border-radius: 50%; background: #fff; border: 2.5px solid #1B2452; color: #1B2452; font-family: 'Poppins', sans-serif; font-size: 11px; font-weight: 800; }
+.jr-stage.ph2 .jr-dot { border-color: #0B47B0; color: #0B47B0; }
+.jr-stage.ph3 .jr-dot { border-color: #4FE8DC; color: #14203F; }
+.jr-stage.ph3:first-of-type .jr-dot, .jr-stage.ph3 .jr-dot { background: #F4FDFB; }
+.jr-name { padding-top: 4px; color: #14203F; font-size: 15px; font-weight: 700; line-height: 1.7; }
+.jr-divide { position: relative; z-index: 1; margin: 2px 0 16px; margin-inline-start: 47px; padding: 13px 14px; border-radius: 14px 4px; background: #F7FCE9; border: 1.5px dashed #BAE620; }
+.jr-divide b { display: block; margin-bottom: 6px; color: #1B2452; font-family: 'Poppins', 'Noto Kufi Arabic', sans-serif; font-size: 12px; font-weight: 800; }
+.jr-divide span { display: block; color: #14203F; font-size: 13.5px; font-weight: 500; line-height: 1.95; }
+@media (min-width: 720px) { .jr-name { font-size: 15.5px; } .jr-divide span { font-size: 14px; } }

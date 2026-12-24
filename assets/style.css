@@ -256,6 +256,10 @@ img { max-width: 100%; }
 .jr-phase { position: relative; z-index: 1; margin: 16px 0 10px; padding: 7px 14px; background: #fff; color: #0B47B0; font-family: 'Poppins', 'Noto Kufi Arabic', sans-serif; font-size: 11.5px; font-weight: 800; line-height: 1.6; letter-spacing: 0.1px; }
 .jr-phase:first-child { margin-top: 0; }
 .jr-stage { position: relative; display: flex; align-items: flex-start; gap: 12px; padding: 0 0 14px; }
+.jr-svc { margin: 18px 0 4px; }
+.jr-steps { margin: 0; }
+.jr-steps .jr-name { font-size: 15px; line-height: 1.95; }
+.jr-svc .jr-name { line-height: 1.9; }
 .jr-dot { position: relative; z-index: 1; flex: none; display: grid; place-items: center; width: 35px; height: 35px; border-radius: 50%; background: #fff; border: 2.5px solid #1B2452; color: #1B2452; font-family: 'Poppins', sans-serif; font-size: 11px; font-weight: 800; }
 .jr-stage.ph2 .jr-dot { border-color: #0B47B0; color: #0B47B0; }
 .jr-stage.ph3 .jr-dot { border-color: #4FE8DC; color: #14203F; }
@@ -265,3 +269,18 @@ img { max-width: 100%; }
 .jr-divide b { display: block; margin-bottom: 6px; color: #1B2452; font-family: 'Poppins', 'Noto Kufi Arabic', sans-serif; font-size: 12px; font-weight: 800; }
 .jr-divide span { display: block; color: #14203F; font-size: 13.5px; font-weight: 500; line-height: 1.95; }
 @media (min-width: 720px) { .jr-name { font-size: 15.5px; } .jr-divide span { font-size: 14px; } }
+
+
+/* ---------- طريقة العمل: the five steps as one designed block ---------- */
+.way-panel { max-width: 720px; margin-top: 24px; padding: 18px; border-radius: 26px; background: #F4F7FF; border: 1.5px solid #d9e0f2; }
+.way-ribbon { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 9px; max-width: 680px; margin: 22px 0 20px; padding: 12px 14px; border-radius: 14px; background: #BAE620; color: #1B2452; font-family: 'Poppins', sans-serif; font-size: 11.5px; font-weight: 800; letter-spacing: 0.2px; text-align: center; }
+.way-ribbon i { display: block; width: 7px; height: 7px; transform: rotate(45deg); background: #1B2452; border-radius: 2px; opacity: 0.8; }
+.way-list { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
+.way-step { display: flex; align-items: flex-start; gap: 14px; padding: 16px 16px 15px; background: #fff; border: 1.5px solid #e2e7f4; border-radius: 18px 5px; box-shadow: 0 3px 0 rgba(27, 36, 82, 0.05); }
+.way-num { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 13px 4px; background: #1B2452; color: #BAE620; font-family: 'Poppins', sans-serif; font-size: 13px; font-weight: 800; }
+.way-step:nth-child(2) .way-num { background: #0B47B0; color: #fff; }
+.way-step:nth-child(3) .way-num { background: #0B47B0; color: #4FE8DC; }
+.way-step:nth-child(4) .way-num { background: #4FE8DC; color: #14203F; }
+.way-step:nth-child(5) .way-num { background: #BAE620; color: #1B2452; }
+.way-txt { margin: 0; padding-top: 3px; color: #14203F; font-size: 15px; font-weight: 600; line-height: 1.95; }
+@media (min-width: 760px) { .way-panel { padding: 22px; } .way-txt { font-size: 15.5px; } }

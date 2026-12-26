@@ -332,3 +332,45 @@ img { max-width: 100%; }
     .rv-client-en { font-size: 9.5px; }
     .rv-client-ar { font-size: 12px; }
 }
+
+/* ---------- language switch ---------- */
+.site-nav .lang-switch {
+    margin-inline-start: auto;
+    padding: 6px 14px;
+    border: 2px solid #1B2452;
+    border-radius: 30px;
+    box-shadow: 3px 3px 0 #BAE620;
+    font-family: 'Poppins', 'Noto Kufi Arabic', sans-serif;
+    font-size: 12.5px;
+    font-weight: 800;
+    line-height: 1.6;
+    align-self: center;
+}
+.site-nav .lang-switch[lang='ar'] { font-family: 'Noto Kufi Arabic', sans-serif; }
+
+/* ---------- English pages: same layout, same logical spacing ----------
+   The layout already uses logical properties (inline-start/end), so it mirrors
+   by itself. Only physical text-align values need flipping for LTR. */
+html[lang='en'] body { font-family: 'Poppins', 'Noto Kufi Arabic', system-ui, sans-serif; line-height: 1.75; }
+html[lang='en'] .h1,
+html[lang='en'] .card-en,
+html[lang='en'] .journey,
+html[lang='en'] .next b,
+html[lang='en'] .grp-en,
+html[lang='en'] .result-badge b,
+html[lang='en'] .who-tag,
+html[lang='en'] .svc-ar { text-align: left; }
+html[lang='en'] .p,
+html[lang='en'] .lead,
+html[lang='en'] .card-sum,
+html[lang='en'] .who-list li,
+html[lang='en'] .get-list li,
+html[lang='en'] .topic-grid li,
+html[lang='en'] .chips li,
+html[lang='en'] .way li,
+html[lang='en'] .door-items li,
+html[lang='en'] .ab-flow li { line-height: 1.75; }
+html[lang='en'] .q { letter-spacing: -0.2px; }
+
+html[lang='en'] .grp-ar { font-family: 'Poppins', 'Noto Kufi Arabic', sans-serif; }
+html[lang='en'] .grp-en { text-align: left; }

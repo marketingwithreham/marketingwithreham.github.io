@@ -18,7 +18,7 @@
 </head>
 <body>
 <div class="page">
-<nav class="site-nav" aria-label="صفحات الموقع"><a href="/" aria-current="page">الرئيسية</a><a href="/about/">من أنا</a><a href="/who-we-work-with/">Who We Work With</a><a href="/services/">الخدمات</a><a href="/process/">طريقة العمل</a><a href="/reviews/">آراء العملاء</a><a href="/contact/">تواصل</a><a class="lang-switch" href="/en/" hreflang="en" lang="en" dir="ltr">English</a></nav>
+<nav class="site-nav" aria-label="صفحات الموقع"><a href="/" aria-current="page">الرئيسية</a><a href="/about/">من أنا</a><a href="/who-we-work-with/">Who We Work With</a><a href="/services/">الخدمات</a><a href="/process/">طريقة العمل</a><a href="/reviews/">آراء العملاء</a><a href="/contact/">تواصل</a><details class="lang-menu"><summary>Language</summary><ul><li><a href="/" hreflang="ar" lang="ar" dir="rtl" aria-current="true">عربي</a></li><li><a href="/en/" hreflang="en" lang="en" dir="ltr">English</a></li></ul></details></nav>
 <main>
 <section class="hero">
 <img class="hero-sig" src="/assets/signature-white.png" alt="Reham Ehab">
@@ -119,5 +119,22 @@
 <p class="foot-line">Marketing With Reham — كل الحقوق محفوظة.</p>
 </footer>
 </div>
+<script>
+(function () {
+  function closeAll() {
+    document.querySelectorAll('details.lang-menu[open]').forEach(function (d) {
+      d.removeAttribute('open');
+    });
+  }
+  document.addEventListener('click', function (e) {
+    document.querySelectorAll('details.lang-menu[open]').forEach(function (d) {
+      if (!d.contains(e.target)) d.removeAttribute('open');
+    });
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') closeAll();
+  });
+})();
+</script>
 </body>
 </html>

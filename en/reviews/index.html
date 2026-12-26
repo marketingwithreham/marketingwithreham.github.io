@@ -18,7 +18,7 @@
 </head>
 <body>
 <div class="page">
-<nav class="site-nav" aria-label="Site pages"><a href="/en/">Home</a><a href="/en/about/">About</a><a href="/en/who-we-work-with/">Who We Work With</a><a href="/en/services/">Services</a><a href="/en/process/">How I Work</a><a href="/en/reviews/" aria-current="page">Reviews</a><a href="/en/contact/">Contact</a><a class="lang-switch" href="/reviews/" hreflang="ar" lang="ar" dir="rtl">عربي</a></nav>
+<nav class="site-nav" aria-label="Site pages"><a href="/en/">Home</a><a href="/en/about/">About</a><a href="/en/who-we-work-with/">Who We Work With</a><a href="/en/services/">Services</a><a href="/en/process/">How I Work</a><a href="/en/reviews/" aria-current="page">Reviews</a><a href="/en/contact/">Contact</a><details class="lang-menu"><summary>Language</summary><ul><li><a href="/reviews/" hreflang="ar" lang="ar" dir="rtl">عربي</a></li><li><a href="/en/reviews/" hreflang="en" lang="en" dir="ltr" aria-current="true">English</a></li></ul></details></nav>
 <main>
 <section class="sec first"><h2 class="h2">Client Reviews</h2><div class="rv-list"><article class="rv-card"><div class="rv-head"><img class="rv-sig" src="/assets/signature-navy.png" alt="Reham Ehab"><span class="rv-chip" dir="ltr">REVIEW</span></div><div class="rv-frame"><img src="/assets/reviews/review-heba.jpg" alt="Heba Ali’s review on Facebook" loading="lazy" decoding="async"></div><span class="rv-mark" dir="ltr">MarketingWithReham</span></article><article class="rv-card"><div class="rv-head"><img class="rv-sig" src="/assets/signature-navy.png" alt="Reham Ehab"><span class="rv-chip" dir="ltr">REVIEW</span></div><div class="rv-frame"><img src="/assets/reviews/review-eman.jpg" alt="Eman Fadel’s review on Facebook" loading="lazy" decoding="async"></div><span class="rv-mark" dir="ltr">MarketingWithReham</span></article><article class="rv-card"><div class="rv-head"><img class="rv-sig" src="/assets/signature-navy.png" alt="Reham Ehab"><span class="rv-chip" dir="ltr">REVIEW</span></div><div class="rv-frame"><img src="/assets/reviews/review-nourahan.jpg" alt="نورهان إبراهيم’s review on Facebook" loading="lazy" decoding="async"></div><span class="rv-mark" dir="ltr">MarketingWithReham</span></article><article class="rv-card"><div class="rv-head"><img class="rv-sig" src="/assets/signature-navy.png" alt="Reham Ehab"><span class="rv-chip" dir="ltr">REVIEW</span></div><div class="rv-frame"><img src="/assets/reviews/review-heba-mahmoud.jpg" alt="Heba Mahmoud’s recommendation on LinkedIn" loading="lazy" decoding="async"></div><span class="rv-mark" dir="ltr">MarketingWithReham</span></article><article class="rv-card"><div class="rv-head"><img class="rv-sig" src="/assets/signature-navy.png" alt="Reham Ehab"><span class="rv-chip" dir="ltr">REVIEW</span></div><div class="rv-frame"><img src="/assets/reviews/review-nour-ibrahim.jpg" alt="Nour Ibrahim’s recommendation on LinkedIn" loading="lazy" decoding="async"></div><span class="rv-mark" dir="ltr">MarketingWithReham</span></article><article class="rv-card rv-card--label"><div class="rv-head"><img class="rv-sig" src="/assets/signature-navy.png" alt="Reham Ehab"><span class="rv-client"><span class="rv-client-en" dir="ltr">CEO &amp; Business Owner</span><span class="rv-client-ar" dir="rtl">مواسم الخيرات</span></span><span class="rv-chip" dir="ltr">REVIEW</span></div><div class="rv-frame"><img src="/assets/reviews/review-whatsapp.jpg" alt="WhatsApp conversation with a client" loading="lazy" decoding="async"></div><span class="rv-mark" dir="ltr">MarketingWithReham</span></article></div></section>
 </main>
@@ -28,5 +28,22 @@
 <p class="foot-line">Marketing With Reham — All rights reserved.</p>
 </footer>
 </div>
+<script>
+(function () {
+  function closeAll() {
+    document.querySelectorAll('details.lang-menu[open]').forEach(function (d) {
+      d.removeAttribute('open');
+    });
+  }
+  document.addEventListener('click', function (e) {
+    document.querySelectorAll('details.lang-menu[open]').forEach(function (d) {
+      if (!d.contains(e.target)) d.removeAttribute('open');
+    });
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') closeAll();
+  });
+})();
+</script>
 </body>
 </html>

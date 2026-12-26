@@ -18,7 +18,7 @@
 </head>
 <body>
 <div class="page">
-<nav class="site-nav" aria-label="Site pages"><a href="/en/">Home</a><a href="/en/about/">About</a><a href="/en/who-we-work-with/">Who We Work With</a><a href="/en/services/" aria-current="page">Services</a><a href="/en/process/">How I Work</a><a href="/en/reviews/">Reviews</a><a href="/en/contact/">Contact</a><a class="lang-switch" href="/services/" hreflang="ar" lang="ar" dir="rtl">عربي</a></nav>
+<nav class="site-nav" aria-label="Site pages"><a href="/en/">Home</a><a href="/en/about/">About</a><a href="/en/who-we-work-with/">Who We Work With</a><a href="/en/services/" aria-current="page">Services</a><a href="/en/process/">How I Work</a><a href="/en/reviews/">Reviews</a><a href="/en/contact/">Contact</a><details class="lang-menu"><summary>Language</summary><ul><li><a href="/services/" hreflang="ar" lang="ar" dir="rtl">عربي</a></li><li><a href="/en/services/" hreflang="en" lang="en" dir="ltr" aria-current="true">English</a></li></ul></details></nav>
 <main>
 <section class="sec first">
 <h2 class="h2">My Services</h2>
@@ -74,5 +74,22 @@
 <p class="foot-line">Marketing With Reham — All rights reserved.</p>
 </footer>
 </div>
+<script>
+(function () {
+  function closeAll() {
+    document.querySelectorAll('details.lang-menu[open]').forEach(function (d) {
+      d.removeAttribute('open');
+    });
+  }
+  document.addEventListener('click', function (e) {
+    document.querySelectorAll('details.lang-menu[open]').forEach(function (d) {
+      if (!d.contains(e.target)) d.removeAttribute('open');
+    });
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') closeAll();
+  });
+})();
+</script>
 </body>
 </html>
